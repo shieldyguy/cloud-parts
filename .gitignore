@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+# written by install.sh
+env.sh

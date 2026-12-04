@@ -1,0 +1,28 @@
+(footprint "Fuse_1812_4532Metric_Bourns_MF-MSMF_Style1"
+	(version 20260206)
+	(generator "cloud-parts")
+	(layer "F.Cu")
+	(descr "Bourns MF-MSMF 1812 PTC resettable fuse, Style 1 (MF-MSMF010 and others, datasheet p.4-6 table), body 4.37-4.73 x 3.07-3.41; recommended pad layout p.7 Style 1: pads 1.5 x 3.2, 2.7 apart")
+	(tags "fuse PTC resettable 1812 Bourns MF-MSMF")
+	(property "Reference" "REF**" (at 0 -2.6 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+	(property "Value" "Fuse_1812_4532Metric_Bourns_MF-MSMF_Style1" (at 0 2.6 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(attr smd)
+	(fp_line (start -1.15 -1.75) (end 1.15 -1.75) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_line (start -1.15 1.75) (end 1.15 1.75) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(fp_rect (start -3.1 -1.9) (end 3.1 1.9) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+	(fp_rect (start -2.275 -1.62) (end 2.275 1.62) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+	(fp_text user "${REFERENCE}" (at 0 0 0) (layer "F.Fab") (effects (font (size 0.5 0.5) (thickness 0.08))))
+	(pad "1" smd roundrect (at -2.1 0) (size 1.5 3.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+	(pad "2" smd roundrect (at 2.1 0) (size 1.5 3.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+	(model "${CLOUD_PARTS}/kicad/3dmodels/Fuse.3dshapes/Fuse_1812_4532Metric_Bourns_MF-MSMF_Style1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
